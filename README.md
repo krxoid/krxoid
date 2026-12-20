@@ -4,14 +4,14 @@
 
 Building things, breaking things, and figuring out how they work.
 
-> Time is on my side. I'm just getting started. ⏳
+> Beginner developer. ⏳
 
 ---
 
 ### 🚀 What I'm building
 
-* 🧩 **matcc** — A toy C compiler targeting BatPU-2 assembly.
-* 🏫 **SGS Server** — A school management backend built with Java, Spring Boot, and PostgreSQL.
+* 🧩 **libpkgcompat** — Small library abstracting native linux package managers.
+* 🏫 **sgs-Server** — A school management backend learning example built with Java, Spring Boot, and PostgreSQL.
 * 🖥️ **rock-core** — Tools for Minecraft Bedrock server management.
 
 ### 🛠️ My toolbox
@@ -20,8 +20,8 @@ Building things, breaking things, and figuring out how they work.
 
 ### 🧠 Currently exploring
 
-* ⚙️ Compiler design & systems programming
-* 👁️ Computer vision & object tracking
+* ⚙️ Small, practical tools
+* 👁️ Computer vision & object detection
 * 🌐 Backend engineering
 
 ### 📊 GitHub stats
